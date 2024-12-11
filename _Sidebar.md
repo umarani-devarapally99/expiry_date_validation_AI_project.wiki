@@ -1,0 +1,3 @@
+# Literature Review:
+
+Barcode, QR Code , Pyzbar , Pillow , OpenCV , Pytesseract , Optical Character Recognition (OCR) , Classification techniques- logistic Regression , Decision Tree classifier , Random forest classifier , Support Vector machine , Regression techniques - linear Regression , lazzo and Ridge Regression , Decision Tree Regression. Recommendation Techniques - collaborative filtering , content-based Filtering , Matrix Factorization.
