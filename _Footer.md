@@ -7,6 +7,7 @@ Uma Rani Devarapally
 
 # Literature Review:
 
+# Project code:-
 # Analysis: 
 The project adopted a phased approach:
 Phase 1: Barcode decoding revealed product identifiers but not expiry dates.
