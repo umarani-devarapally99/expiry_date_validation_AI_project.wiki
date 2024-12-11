@@ -8,6 +8,7 @@ Uma Rani Devarapally
 # Literature Review:
 
 # Project code:-
+https://github.com/umarani-devarapally99/expiry_date_validation_AI_project/blob/main/dataset.csv
 # Analysis: 
 The project adopted a phased approach:
 Phase 1: Barcode decoding revealed product identifiers but not expiry dates.
